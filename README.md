@@ -1,3 +1,5 @@
+![siraOS 9.9 LTS Sovereign Ecosystem Banner](./assets/siraos-ecosystem-banner.png)
+
 # Nosakhare Alex Usiomoifo (Sir A)
 
 **Owner, Founder & Lead Operating System Architect of [siraOS 9.9.0 LTS ("Resolute Sovereign")](https://github.com/discointrade/siraOS)**  
@@ -7,11 +9,13 @@ Founder of **Sir A Studios.** & **NT Network Solutions.** · Benin City, Edo Sta
 [![Sir A Studios](https://img.shields.io/badge/Sir_A_Studios-sirastudios.netlify.app-0f766e?style=for-the-badge)](https://sirastudios.netlify.app/founder)
 [![siraOS Repo](https://img.shields.io/badge/Flagship_OS-siraOS_9.9.0_LTS-7c5821?style=for-the-badge)](https://github.com/discointrade/siraOS)
 [![Medium](https://img.shields.io/badge/Medium-@alexnosaalex-111827?style=for-the-badge)](https://medium.com/@alexnosaalex/nosakhare-alex-usiomoifo-sir-a-engineering-siraos-and-a-sovereign-ai-ecosystem-for-humanity-07389f72fc63)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alex_N._Usiomoifo-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/alex-n-usiomoifo-9aa158101)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nosakhare_Alex_Usiomoifo_(Sir_A)-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nosakhare-alex-usiomoifo-sir-a-9aa158101)
 
 ---
 
 ### Who I Am
+
+<img src="./assets/nosakhare-alex-usiomoifo-refined.jpg" alt="Nosakhare Alex Usiomoifo (Sir A)" width="170" align="right" style="border-radius:14px;margin:0 0 12px 18px;" />
 
 Nosakhare Alex Usiomoifo (widely known as Sir A) is a Nigerian operating system architect, kernel and browser engine creator, post-quantum cybersecurity specialist, AI systems engineer, and author. Born into Bini heritage from Benin City, Edo State, and leading engineering operations from Abuja, Nigeria, he is the Owner, Founder, and Lead Architect of siraOS 9.9.0 LTS ("Resolute Sovereign") — a standalone bare-metal POSIX/Linux, AI-native, and 2.67ms Vulkan gaming operating system certified across 30/30 live siraos-qa gates (99.9/100 · 9.78/10 technical benchmark vs. the top 6 global OSes). Compiled natively in C++20 and GTK4 (0% Electron) with a 0.09ms partial-present 2× Liquid Retina XDR compositor, clean-room C++20 SiraEngine™ 1.0 browser core, C17 SiraCore™ microkernel + Ring-0 PKCS#7-signed siraos_platform.ko, NIST ML-KEM-1024/ML-DSA-87 Post-Quantum OmniVault (SQOV-1024), Ed25519+SHA-256 integrity sealing across 123 system artifacts, AI-driven adaptive silicon governor, and 94 cataloged applications built through Sir A Studios and NT Network Solutions — now open for public download, independent tech evaluation, and global x86_64/ARM64 hardware OEM preloads.
 
