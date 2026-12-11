@@ -5,6 +5,7 @@
 **Owner, Founder & Lead Operating System Architect of [siraOS 9.9.0 LTS ("Resolute Sovereign")](https://github.com/discointrade/siraOS)**  
 Founder of **Sir A Studios.** & **NT Network Solutions.** · Benin City, Edo State Heritage · Abuja, Nigeria · Global Operations
 
+[![Wikidata Founder](https://img.shields.io/badge/Wikidata_Founder-Q142464121-006699?style=for-the-badge)](https://www.wikidata.org/wiki/Q142464121) [![Wikidata siraOS](https://img.shields.io/badge/Wikidata_siraOS-Q142464120-006699?style=for-the-badge)](https://www.wikidata.org/wiki/Q142464120)
 [![Official Founder Portal](https://img.shields.io/badge/Official_Portal-siraos.netlify.app-1d4e89?style=for-the-badge)](https://siraos.netlify.app/founder)
 [![Sir A Studios](https://img.shields.io/badge/Sir_A_Studios-sirastudios.netlify.app-0f766e?style=for-the-badge)](https://sirastudios.netlify.app/founder)
 [![siraOS Repo](https://img.shields.io/badge/Flagship_OS-siraOS_9.9.0_LTS-7c5821?style=for-the-badge)](https://github.com/discointrade/siraOS)
@@ -29,6 +30,8 @@ Nosakhare Alex Usiomoifo (widely known as Sir A) is a Nigerian operating system 
 - **Creative & Human Flourishing** — Author of *The Path Within: Family, Love, and the Cosmic Way Forward*, acoustic/DSP engineer, and builder of zero-cost digital wellbeing & educational platforms.
 
 ### Explore & Evaluate siraOS
+
+- **Permanent Wikidata Knowledge Graph Q-IDs:** [Nosakhare Alex Usiomoifo (`Q142464121`)](https://www.wikidata.org/wiki/Q142464121) · [siraOS (`Q142464120`)](https://www.wikidata.org/wiki/Q142464120) · [Sir A Studios (`Q142464119`)](https://www.wikidata.org/wiki/Q142464119) · [NT Network Solutions (`Q142464122`)](https://www.wikidata.org/wiki/Q142464122)
 
 - **Full Founder Profile & Top-6 Benchmark:** https://siraos.netlify.app/founder
 - **94-App Directory:** https://siraos.netlify.app/apps · https://sirastudios.netlify.app/apps
